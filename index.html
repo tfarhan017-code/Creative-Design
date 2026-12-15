@@ -1723,6 +1723,69 @@ header{
   }
 </style>
 
+
+<style id="services-touch-line-fix">
+/* Remove mobile tap/focus marks from service cards and their controls,
+   without changing the videos, card layout, or scroll animation. */
+.services .service,
+.services .service *,
+.services .service-tabs,
+.services .service-tab,
+.services .services-stage,
+.services .services-stage * {
+  -webkit-tap-highlight-color: transparent !important;
+}
+.services .service:focus,
+.services .service:focus-visible,
+.services .service:active,
+.services .service *:focus,
+.services .service *:focus-visible,
+.services .service *:active,
+.services .service-tab:focus,
+.services .service-tab:focus-visible,
+.services .service-tab:active {
+  outline: none !important;
+  box-shadow: none !important;
+}
+.services .service,
+.services .service:focus,
+.services .service:focus-visible,
+.services .service:active {
+  border-top-color: transparent !important;
+  border-bottom-color: transparent !important;
+}
+</style>
+
+
+<style id="services-horizontal-overlay-line-fix">
+/* Remove the old horizontal overlay edge that appeared across each service video. */
+.services .service::after,
+.services .service:active::after,
+.services .service:focus::after,
+.services .service:focus-visible::after {
+  content: none !important;
+  display: none !important;
+  background: none !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+.services .service,
+.services .service *,
+.services .service-tabs,
+.services .service-tab {
+  -webkit-tap-highlight-color: transparent !important;
+}
+.services .service:focus,
+.services .service:focus-visible,
+.services .service:active,
+.services .service-tab:focus,
+.services .service-tab:focus-visible,
+.services .service-tab:active {
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+</style>
+
 </head>
 <body>
 <div class="scroll-progress" id="scrollProgress"></div>
