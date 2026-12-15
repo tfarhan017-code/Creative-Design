@@ -734,6 +734,25 @@ header .nav { width:100%; max-width:1440px; margin-inline:auto; }
 @media (prefers-reduced-motion: reduce) {
   .services .service::before { transition:none !important; }
 }
+
+/* OUR SERVICES card videos. The existing image remains as a fallback until a video is uploaded. */
+.services .service { position: relative !important; isolation: isolate !important; }
+.services .service .service-video {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: -1 !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  pointer-events: none !important;
+}
+.services .service::after { z-index: 0 !important; }
+.services .service .number,
+.services .service h3,
+.services .service p { z-index: 1 !important; }
 </style>
 
 
@@ -1660,7 +1679,7 @@ header{
 </div></section>
 <section class="services" id="services"><div class="container"><div class="section-top reveal"><div><div class="eyebrow"><span class="lang-copy" data-bn="০৩ / আমাদের সেবাসমূহ" data-en="03 / What we do">০৩ / আমাদের সেবাসমূহ</span></div><h2 class="services-display-title"><span class="lang-copy" data-bn="আমাদের সেবা" data-en="OUR SERVICES">আমাদের সেবা</span></h2></div><p><span class="lang-copy" data-bn="ভাবনা থেকে চূড়ান্ত ডেলিভারি পর্যন্ত আপনার কাজের প্রতিটি ধাপে পাশে থাকি সৃজনশীল সেবা নিয়ে।" data-en="Flexible creative services to support your workflow — from concept development to final delivery.">ভাবনা থেকে চূড়ান্ত ডেলিভারি পর্যন্ত আপনার কাজের প্রতিটি ধাপে পাশে থাকি সৃজনশীল সেবা নিয়ে।</span></p></div>
 <div class="services-list">
-<div class="service reveal"><span class="number"><span class="lang-copy" data-bn="01" data-en="01">01</span></span><h3><span class="lang-copy" data-bn="ভিডিও এডিটিং ও পোস্ট-প্রোডাকশন" data-en="Video Editing &amp; Post-Production">ভিডিও এডিটিং ও পোস্ট-প্রোডাকশন</span></h3><p><span class="lang-copy" data-bn="প্রফেশনাল এডিটিং, কালার গ্রেডিং, সাউন্ড ডিজাইন ও পরিপাটি ফাইনাল ডেলিভারি।" data-en="Professional editing, colour grading, sound design, compositing and polished final delivery.">প্রফেশনাল এডিটিং, কালার গ্রেডিং, সাউন্ড ডিজাইন ও পরিপাটি ফাইনাল ডেলিভারি।</span></p><span class="arrow"><span class="lang-copy" data-bn="↗" data-en="↗">↗</span></span></div>
+<div class="service reveal"><video class="service-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="assets/services01.mp4" type="video/mp4"/></video><video class="service-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="assets/services02.mp4" type="video/mp4"/></video><video class="service-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="assets/services03.mp4" type="video/mp4"/></video><video class="service-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="assets/services04.mp4" type="video/mp4"/></video><video class="service-video" autoplay muted loop playsinline preload="metadata" aria-hidden="true"><source src="assets/services05.mp4" type="video/mp4"/></video><span class="number"><span class="lang-copy" data-bn="01" data-en="01">01</span></span><h3><span class="lang-copy" data-bn="ভিডিও এডিটিং ও পোস্ট-প্রোডাকশন" data-en="Video Editing &amp; Post-Production">ভিডিও এডিটিং ও পোস্ট-প্রোডাকশন</span></h3><p><span class="lang-copy" data-bn="প্রফেশনাল এডিটিং, কালার গ্রেডিং, সাউন্ড ডিজাইন ও পরিপাটি ফাইনাল ডেলিভারি।" data-en="Professional editing, colour grading, sound design, compositing and polished final delivery.">প্রফেশনাল এডিটিং, কালার গ্রেডিং, সাউন্ড ডিজাইন ও পরিপাটি ফাইনাল ডেলিভারি।</span></p><span class="arrow"><span class="lang-copy" data-bn="↗" data-en="↗">↗</span></span></div>
 <div class="service reveal"><span class="number"><span class="lang-copy" data-bn="02" data-en="02">02</span></span><h3><span class="lang-copy" data-bn="মোশন গ্রাফিক্স ও অ্যানিমেশন" data-en="Motion Graphics &amp; Animation">মোশন গ্রাফিক্স ও অ্যানিমেশন</span></h3><p><span class="lang-copy" data-bn="২ডি অ্যানিমেশন, কাইনেটিক টাইপোগ্রাফি, লোগো অ্যানিমেশন ও আকর্ষণীয় ভিজ্যুয়াল ইফেক্ট।" data-en="2D animation, kinetic typography, logo animation, explainers and engaging visual effects.">২ডি অ্যানিমেশন, কাইনেটিক টাইপোগ্রাফি, লোগো অ্যানিমেশন ও আকর্ষণীয় ভিজ্যুয়াল ইফেক্ট।</span></p><span class="arrow"><span class="lang-copy" data-bn="↗" data-en="↗">↗</span></span></div>
 <div class="service reveal"><span class="number"><span class="lang-copy" data-bn="03" data-en="03">03</span></span><h3><span class="lang-copy" data-bn="ডিজাইন ও ভিজ্যুয়ালাইজেশন" data-en="Design &amp; Visualization">ডিজাইন ও ভিজ্যুয়ালাইজেশন</span></h3><p><span class="lang-copy" data-bn="সৃজনশীল ডিজাইন ও আকর্ষণীয় ভিজ্যুয়ালের মাধ্যমে ভাবনাকে রূপ দিই কার্যকর ও স্মরণীয় অভিজ্ঞতায়।" data-en="Bringing ideas to life through creative design, stunning visuals, and professional visualization that turn concepts into impactful experiences.">সৃজনশীল ডিজাইন ও আকর্ষণীয় ভিজ্যুয়ালের মাধ্যমে ভাবনাকে রূপ দিই কার্যকর ও স্মরণীয় অভিজ্ঞতায়।</span></p><span class="arrow"><span class="lang-copy" data-bn="↗" data-en="↗">↗</span></span></div>
 <div class="service reveal"><span class="number"><span class="lang-copy" data-bn="04" data-en="04">04</span></span><h3><span class="lang-copy" data-bn="গ্রাফিক ও সোশ্যাল মিডিয়া ডিজাইন" data-en="Graphic &amp; Social Media Design">গ্রাফিক ও সোশ্যাল মিডিয়া ডিজাইন</span></h3><p><span class="lang-copy" data-bn="ক্যাম্পেইন ক্রিয়েটিভ, ব্র্যান্ড ভিজ্যুয়াল, সোশ্যাল মিডিয়া কনটেন্ট ও ডিজিটাল ডিজাইন।" data-en="Campaign creatives, brand visuals, social media content and digital design systems.">ক্যাম্পেইন ক্রিয়েটিভ, ব্র্যান্ড ভিজ্যুয়াল, সোশ্যাল মিডিয়া কনটেন্ট ও ডিজিটাল ডিজাইন।</span></p><span class="arrow"><span class="lang-copy" data-bn="↗" data-en="↗">↗</span></span></div>
