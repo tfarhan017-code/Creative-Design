@@ -1533,6 +1533,101 @@ header{
 }
 </style>
 
+
+<style id="hero-copy-bottom-right-refinement">
+/* Compact hero introduction placed at the lower-right over the studio reel */
+.hero.hero-video-stage {
+  position: relative !important;
+}
+.hero-video-stage .hero-grid {
+  position: absolute !important;
+  left: 50% !important;
+  bottom: clamp(34px, 7vh, 78px) !important;
+  transform: translateX(-50%) !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: flex-end !important;
+  width: min(var(--content-max, 1240px), calc(100% - 2 * var(--layout-gutter, 4vw))) !important;
+  min-height: 0 !important;
+  z-index: 3 !important;
+}
+.hero-video-stage .hero-grid > .reveal {
+  width: min(100%, 470px) !important;
+  max-width: 470px !important;
+  margin: 0 !important;
+  text-align: right !important;
+}
+.hero-video-stage .eyebrow {
+  font-size: 9px !important;
+  letter-spacing: .12em !important;
+  margin-bottom: 12px !important;
+}
+.hero-video-stage h1 {
+  font-size: clamp(34px, 4.1vw, 58px) !important;
+  line-height: 1.02 !important;
+  letter-spacing: -.055em !important;
+  margin: 10px 0 13px !important;
+}
+.hero-video-stage .hero-copy {
+  max-width: 430px !important;
+  margin-left: auto !important;
+  font-size: 11px !important;
+  line-height: 1.65 !important;
+}
+.hero-video-stage .hero-actions {
+  justify-content: flex-end !important;
+  gap: 8px !important;
+  margin-top: 17px !important;
+}
+.hero-video-stage .hero-actions .btn {
+  min-height: 36px !important;
+  padding: 10px 13px !important;
+  font-size: 9px !important;
+  gap: 9px !important;
+}
+@media (max-width: 760px) {
+  .hero-video-stage .hero-grid {
+    bottom: 28px !important;
+    width: calc(100% - 36px) !important;
+  }
+  .hero-video-stage .hero-grid > .reveal {
+    width: min(100%, 390px) !important;
+    max-width: 390px !important;
+  }
+  .hero-video-stage h1 {
+    font-size: clamp(31px, 8vw, 43px) !important;
+    margin: 8px 0 10px !important;
+  }
+  .hero-video-stage .eyebrow {
+    font-size: 8px !important;
+    margin-bottom: 8px !important;
+  }
+  .hero-video-stage .hero-copy {
+    font-size: 10px !important;
+    line-height: 1.55 !important;
+  }
+  .hero-video-stage .hero-actions {
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    flex-wrap: wrap !important;
+    margin-top: 12px !important;
+  }
+  .hero-video-stage .hero-actions .btn {
+    width: auto !important;
+    min-width: 0 !important;
+    min-height: 33px !important;
+    padding: 8px 10px !important;
+    font-size: 8px !important;
+  }
+}
+@media (max-width: 380px) {
+  .hero-video-stage .hero-grid { bottom: 22px !important; }
+  .hero-video-stage h1 { font-size: 29px !important; }
+  .hero-video-stage .hero-copy { font-size: 9px !important; }
+}
+</style>
+
 </head>
 <body>
 <div class="scroll-progress" id="scrollProgress"></div>
@@ -2228,6 +2323,23 @@ section:not(.hero) {
     min-height: 300px !important;
   }
   .about-art { height: clamp(190px, 54vw, 260px) !important; }
+}
+</style>
+
+
+<style id="hero-copy-extra-small-refinement">
+/* Further reduce only the hero text block while keeping its lower-right placement. */
+.hero-video-stage .hero-grid > .reveal { max-width: 560px !important; width: min(100%, 560px) !important; }
+.hero-video-stage .eyebrow { font-size: 9px !important; letter-spacing: .08em !important; }
+.hero-video-stage h1 { font-size: clamp(38px, 4.6vw, 68px) !important; line-height: 1.02 !important; }
+.hero-video-stage .hero-copy { font-size: 12px !important; line-height: 1.65 !important; max-width: 48ch !important; }
+.hero-video-stage .hero-actions { gap: 8px !important; margin-top: 16px !important; }
+.hero-video-stage .hero-actions .btn { min-height: 38px !important; padding: 9px 13px !important; font-size: 9px !important; }
+@media (max-width: 760px) {
+  .hero-video-stage .hero-grid > .reveal { max-width: 520px !important; }
+  .hero-video-stage h1 { font-size: clamp(34px, 8vw, 52px) !important; }
+  .hero-video-stage .hero-copy { font-size: 11px !important; line-height: 1.55 !important; }
+  .hero-video-stage .hero-actions .btn { min-height: 36px !important; padding: 8px 12px !important; font-size: 9px !important; }
 }
 </style>
 
